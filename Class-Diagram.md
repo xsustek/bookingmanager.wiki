@@ -1,0 +1,1 @@
+![Class Diagram](https://github.com/xsustek/bookingmanager/blob/master/docs/class_diagram.png)

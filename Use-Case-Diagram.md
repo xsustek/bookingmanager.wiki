@@ -1,0 +1,1 @@
+![Use Case Diagram](https://github.com/xsustek/bookingmanager/blob/master/docs/UC_diagram.png)
